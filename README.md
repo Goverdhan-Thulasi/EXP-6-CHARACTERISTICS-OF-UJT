@@ -73,3 +73,10 @@ Therefore, η = 0.56
 The characteristics of UJT were plotted and the intrinsic stand-off ratio was found.
 Intrinsic stand-off ratio, η = 0.56
 Peak voltage, VP = 3.3 V
+
+
+## Simulation output
+
+### UJT characteristics
+
+![UJT characteristic output from LTspice](results/ujt-characteristics.png)
